@@ -1,0 +1,32 @@
+# /prainx open Steve info
+no-pointer: true
+origin: right-top
+# render-time: 100  # 省略则一直显示, 单位 tick
+
+groups:
+  main:
+    panel:
+      type: color
+      x: 8
+      y: 8
+      width: 140
+      height: 26
+      color: '#152031'
+      opacity: 0.81
+    accent:
+      type: color
+      x: main.panel.x + main.panel.width - 2px
+      y: main.panel.y
+      width: 2
+      height: main.panel.height
+      color: '#62DCD7'
+    welcome:
+      type: text
+      x: main.panel.x + 7px
+      y: main.panel.y + 4px
+      width: main.panel.width - 14px
+      height: 18
+      text-align: left
+      vertical-align: center
+      text:
+        - '[#A101] &b欢迎 &f%player_name%'

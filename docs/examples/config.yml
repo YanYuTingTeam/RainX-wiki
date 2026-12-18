@@ -1,0 +1,17 @@
+# 单服设为 standalone, 代理与配套子服使用 proxy. 切换模式后重启.
+spigotMode: proxy
+allowedBackends: []
+
+styles:
+  gold:
+    displayName: '{player}'
+    url: 'file:gold.png'
+    above:
+      - '&6✦ &e起床战争 &6✦'
+  snow:
+    displayName: '{player}'
+    url: 'file:snow.png'
+    fontScale: 0.9
+  title:
+    above:
+      - '&b[#A101] &f{player}'

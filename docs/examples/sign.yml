@@ -1,0 +1,22 @@
+no-pointer: true
+origin: right-top
+
+groups:
+  main:
+    sign:
+      type: button
+      x: 8
+      y: 8
+      width: 80
+      height: 22
+      text: '&e每日签到'
+      color: '#D9152031'
+      hover-color: '#ED277795'
+      tooltip:
+        - '&a左键签到'
+        - '&7右键隐藏'
+      event:
+        onClick:
+          - '-console aersign open %player%'
+        onRightClick:
+          - '-close'

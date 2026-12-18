@@ -1,0 +1,53 @@
+# HUD通知动画 - 测试用
+# 效果: 色块+文字从左侧滑入 -> 停留3秒 -> 从右侧滑出 -> 自动关闭
+# 命令: /rainx open Steve hud_notice
+
+no-pointer: true
+render-time: animtime
+
+groups:
+  main:
+    notice_bg:
+      x: '100'
+      y: '50'
+      width: '200'
+      height: '30'
+      type: 'color'
+      color: '#FF5500'
+      opacity: 0.8
+      animation:
+        onOpen:
+          - type: slide
+            from-x: left
+            to-x: target
+            duration: 20
+            easing: linear
+          - type: wait
+            duration: 60
+          - type: slide
+            from-x: target
+            to-x: right
+            duration: 20
+            easing: linear
+
+    notice_text:
+      x: 'main.notice_bg.x + 10px'
+      y: 'main.notice_bg.y + 5px'
+      width: '180'
+      height: '20'
+      type: 'text'
+      text:
+        - '§f§lWelcome to the server!'
+      scale: 1.0
+      animation:
+        onOpen:
+          - type: slide
+            from-x: '10px - main.notice_bg.width'
+            to-x: target
+            duration: 20
+          - type: wait
+            duration: 60
+          - type: slide
+            from-x: target
+            to-x: '100vw + 11px'
+            duration: 20

@@ -1,0 +1,17 @@
+# 独立计时的通知 HUD，8 秒后只关闭自己。
+no-pointer: true
+stack: true
+z-index: 2
+render-time: 160
+origin: right-top
+groups:
+  tip:
+    panel: {type: color, x: 10, y: 10, width: 147, height: 22, color: '#ED14273B'}
+    label:
+      type: text
+      x: 83.5
+      y: 21
+      self-origin: center-center
+      text: '&e提示  &fEsc 逐层关闭窗口'
+      shadow: false
+      animation: {onOpen: [{type: typewriter, interval: 2}]}

@@ -1,0 +1,155 @@
+# /prainx open Steve demo
+window:
+  x: -1
+  y: -1
+  width: 284
+  height: 158
+  closable: true
+  backdrop: '#9209101C'
+
+no-pointer: false
+origin: left-top
+
+groups:
+  main:
+    background:
+      type: color
+      width: 100%
+      height: 100%
+      color: '#152031'
+      opacity: 0.95
+    accent:
+      type: color
+      width: 100%
+      height: 2
+      color: '#62DCD7'
+    title:
+      type: text
+      x: 14
+      y: 11
+      width: 192
+      height: 16
+      vertical-align: center
+      scale: 1.35
+      text:
+        - '&f名牌工坊'
+    exit:
+      type: button
+      origin: right-top
+      x: 12
+      y: 9
+      width: 20
+      height: 18
+      text: '×'
+      tooltip: '关闭  &7Esc'
+      hover-color: '#B54C55'
+      event: events.close
+    tip:
+      type: text
+      x: main.title.x
+      y: main.title.y + main.title.height + 4px
+      width: 250
+      height: 12
+      vertical-align: center
+      text: '&7选择一款名牌，按 &fF5 &7查看佩戴效果'
+
+  cards:
+    left:
+      type: color
+      x: 12
+      y: 52
+      width: 126
+      height: 61
+      color: '#253349'
+    right:
+      type: color
+      x: cards.left.x + cards.left.width + 8
+      y: cards.left.y
+      width: cards.left.width
+      height: cards.left.height
+      color: '#253349'
+    gold_preview:
+      type: image
+      x: cards.left.x + 5
+      y: cards.left.y + 5
+      width: 116
+      height: 29
+      assets: '[local]gold.png'
+    snow_preview:
+      type: image
+      x: cards.right.x + 5
+      y: cards.gold_preview.y
+      width: 116
+      height: 29
+      assets: '[local]snow.png'
+    gold_name:
+      type: text
+      x: 31
+      y: 65
+      width: 88
+      height: 12
+      text-align: center
+      vertical-align: center
+      text: '%player_name%'
+    snow_name:
+      type: text
+      x: 170
+      y: cards.gold_name.y
+      width: 78
+      height: 12
+      text-align: center
+      vertical-align: center
+      text: '%player_name%'
+    gold:
+      type: button
+      x: cards.left.x + 4
+      y: 89
+      width: cards.left.width - 8
+      height: 20
+      text: '&e鎏金'
+      hover-color: '#946522'
+      tooltip: '点击佩戴 &e鎏金'
+      event:
+        onClick:
+          - '-tag gold'
+          - '-close'
+    snow:
+      type: button
+      x: cards.right.x + 4
+      y: cards.gold.y
+      width: cards.gold.width
+      height: cards.gold.height
+      text: '&b初雪'
+      hover-color: '#277795'
+      tooltip: '点击佩戴 &b初雪'
+      event:
+        onClick:
+          - '-tag snow'
+          - '-close'
+
+  footer:
+    welcome:
+      type: text
+      x: 14
+      y: 127
+      width: 166
+      height: 16
+      vertical-align: center
+      text: '[#A101] &7你好，&f%player_name%'
+    reset:
+      type: button
+      origin: right-bottom
+      x: 12
+      y: 13
+      width: 76
+      height: 20
+      text: '恢复默认'
+      event:
+        onClick:
+          - '-tag -'
+          - '-close'
+
+events:
+  close:
+    onClick:
+      - '-close'

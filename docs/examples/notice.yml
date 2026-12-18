@@ -1,0 +1,20 @@
+no-pointer: true
+render-time: animtime
+origin: center-center
+groups:
+  main:
+    notice:
+      type: text
+      text: '[#A101] &b欢迎 &f%player_name%'
+      animation:
+        onOpen:
+          - type: slide
+            from-x: left
+            duration: 20
+            easing: ease-out
+          - type: wait
+            duration: 60
+          - type: slide
+            to-x: right
+            duration: 20
+            easing: ease-in

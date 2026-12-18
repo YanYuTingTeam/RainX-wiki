@@ -1,0 +1,42 @@
+# 模态：只拦截下层操作，不关闭下层。-close 只关闭本次预览。
+origin: center-center
+window:
+  stack: true
+  z-index: 20
+  modal: true
+  closable: true
+  width: 192
+  height: 100
+  backdrop: '#9207111D'
+  hover-sound: random.click
+groups:
+  confirm:
+    panel: {type: color, width: 100%, height: 100%, color: '#203650'}
+    line: {type: color, origin: center-top, width: 100%, height: 2, color: '#57E1C0'}
+    title: {type: text, y: -29, text: '&f确认发布招募？', scale: 1.2, shadow: false}
+    hint: {type: text, y: -6, text: '&7演示模式，不会实际发布。', shadow: false}
+    # 同用窗口底边中心作定位点，两个按钮分别用自身的右下角、左下角对齐。
+    back:
+      type: button
+      origin: center-bottom
+      self-origin: right-bottom
+      x: -3
+      y: 13
+      width: 79
+      height: 21
+      name: '继续编辑'
+      color: '#38536F'
+      hover-color: '#516E8F'
+      event: {onClick: ['-close']}
+    accept:
+      type: button
+      origin: center-bottom
+      self-origin: left-bottom
+      x: 3
+      y: 13
+      width: confirm.back.w
+      height: confirm.back.h
+      name: '确认预览'
+      color: '#12796C'
+      hover-color: '#189981'
+      event: {onClick: ['-msg &a招募预览已确认。', '-close']}

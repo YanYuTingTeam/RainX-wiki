@@ -1,0 +1,28 @@
+# 保存为 plugins/RainX/ui/model-hud.yml。先滑入，再逐字显示，停留 3 秒。
+no-pointer: true
+render-time: animtime
+groups:
+  guide:
+    bg: {type: color, x: 8, y: 8, width: 218, height: 54, color: '#DC101B2A'}
+    villager:
+      type: entity
+      entity: villager
+      x: 10
+      y: 9
+      width: 45
+      height: 51
+      yaw: -20
+      animation:
+        onOpen: [{type: slide, from-x: left, duration: 6, easing: ease-out}]
+    message:
+      type: text
+      x: 58
+      y: 24
+      width: 163
+      height: 33
+      wrap: true
+      text: ['&e村民向导', '&f欢迎回来，%player%！']
+      animation:
+        onOpen:
+          - {type: typewriter, duration: 32, delay: 6}
+          - {type: wait, duration: 60}

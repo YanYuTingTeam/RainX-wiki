@@ -1,0 +1,44 @@
+window:
+  x: -1
+  y: -1
+  width: 220
+  height: 96
+
+groups:
+  main:
+    title:
+      type: text
+      x: 10
+      y: 10
+      text: '&f输入名称 (2 到 16 个字)'
+    name:
+      type: input
+      x: 10
+      y: 28
+      width: 200
+      height: 20
+      maxString: 32
+    submit:
+      type: button
+      x: 10
+      y: 60
+      width: 200
+      height: 22
+      text: '左键提交 / 右键取消'
+      event:
+        onClick:
+          - '-event example.submit main.name'
+        onRightClick:
+          - '-event example.cancel'
+
+events:
+  accepted:
+    onCall:
+      - '-msg &a名称格式正确'
+      - '-close'
+  rejected:
+    onCall:
+      - '-msg &c请输入 2 到 16 个汉字、英文字母、数字或下划线'
+  cancelled:
+    onCall:
+      - '-close'

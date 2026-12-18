@@ -1,0 +1,27 @@
+# 群组服在代理端配置, 单服在 standalone 服配置. 修改后重载下发端.
+# 删除 keys 后面的 {} 并取消需要的示例注释, 或填写自己的快捷键.
+keys: {}
+#  sign:
+#    key: F
+#    event:
+#      onKeyDown:
+#        - '-console aersign open %player%'
+#  information:
+#    key: G
+#    event:
+#      onKeyDown:
+#        - '-open info'
+#      onKeyUp:
+#        - '-close info'
+#  returnLobby:
+#    key: H
+#    hold-time: 40
+#    repeat-interval: 0
+#    event:
+#      onKeyHold:
+#        - '-cmd default spawn'
+#  menu:
+#    key: LCONTROL+R
+#    event:
+#      onKeyDown:
+#        - '-open demo'

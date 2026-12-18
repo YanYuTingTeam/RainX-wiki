@@ -1,0 +1,16 @@
+.idea/
+.vscode/
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Local previews, backups and server data
+*.log
+*.tmp
+*.bak
+*.zip
+.env
+.env.local
+console.key
+players.json
+npcs.json

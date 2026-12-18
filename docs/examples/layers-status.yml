@@ -1,0 +1,19 @@
+# 独立常驻 HUD，打开聊天栏点击它可单独关闭。
+no-pointer: true
+stack: true
+z-index: 1
+origin: left-top
+groups:
+  badge:
+    status:
+      type: button
+      x: 10
+      y: 10
+      width: 110
+      height: 22
+      name: '&b组队大厅  &8/  &f在线'
+      color: '#ED14273B'
+      hover-color: '#ED294763'
+      tooltip: '点击关闭状态栏'
+      event: {onClick: ['-close']}
+    accent: {type: color, x: 10, y: 10, width: 3, height: badge.status.h, color: '#57E1C0'}

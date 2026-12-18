@@ -1,0 +1,98 @@
+# 保存为 plugins/RainX/ui/model.yml。无需额外贴图。鼠标移入下方名称可切换逐字说明。
+window:
+  x: -1
+  y: -1
+  width: 300
+  height: 208
+  backdrop: '#85101825'
+  hover-sound: random.click
+groups:
+  panel:
+    bg: {type: color, width: 100%, height: 100%, color: '#101B2A'}
+    bar: {type: color, x: 12, y: 12, width: 3, height: 11, color: '#58E3C9'}
+    title: {type: text, x: 21, y: 13, text: '&f实体图鉴  &8/  &7MODEL GALLERY', shadow: false}
+    close:
+      type: button
+      x: 269
+      y: 8
+      width: 20
+      height: 17
+      color: '#25364B'
+      hover-color: '#984656'
+      name: '×'
+      event: {onClick: ['-close']}
+  models:
+    me:
+      type: entity
+      entity: player
+      x: 12
+      y: 32
+      width: 88
+      height: 96
+      color: '#22364A'
+      follow-mouse: true
+    zombie:
+      type: entity
+      entity: zombie
+      x: 106
+      y: 32
+      width: 88
+      height: 96
+      color: '#22364A'
+      yaw: -25
+    creeper:
+      type: entity
+      entity: creeper
+      x: 200
+      y: 32
+      width: 88
+      height: 96
+      color: '#22364A'
+      yaw: 25
+  names:
+    self:
+      type: button
+      x: 12
+      y: 128
+      width: 88
+      height: 19
+      name: '&b我的角色'
+      color: '#2A445A'
+      hover-color: '#34677A'
+      hover-target: notes.body
+      hover-text: ['&b我的角色', '&f试着移动鼠标，我会看向你的光标。']
+    undead:
+      type: button
+      x: 106
+      y: 128
+      width: 88
+      height: 19
+      name: '&e僵尸'
+      color: '#2A445A'
+      hover-color: '#34677A'
+      hover-target: notes.body
+      hover-text: ['&e僵尸', '&f天亮了，快给我找一顶头盔！']
+    green:
+      type: button
+      x: 200
+      y: 128
+      width: 88
+      height: 19
+      name: '&a苦力怕'
+      color: '#2A445A'
+      hover-color: '#34677A'
+      hover-target: notes.body
+      hover-text: ['&a苦力怕', '&f嘶……别担心，图鉴里的我不会爆炸。']
+  notes:
+    bg: {type: color, x: 12, y: 157, width: 276, height: 39, color: '#192B3D'}
+    body:
+      type: text
+      x: 21
+      y: 166
+      width: 258
+      height: 27
+      wrap: true
+      text: ['&b你好，%player%！', '&f把鼠标移到角色名称上，看看它们的介绍。']
+      animation:
+        onOpen:
+          - {type: typewriter, delay: 3, interval: 1}

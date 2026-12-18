@@ -1,0 +1,515 @@
+# 保存为 plugins/RainX/ui/smenu.yml，图片放在 textures/smenu/（PNG 和 GIF 同级）。
+# -cmd default 使用玩家自身权限；-cmd op 仅在执行指定子服命令时临时使用 OP。
+# 右键分类收起。按绘制顺序先画桌面和子按钮，再画书页，按钮会从书页下面滑出。
+window:
+  x: 0
+  y: 0
+  width: 100%
+  height: 100%
+  closable: true
+  hover-sound: random.click
+  backdrop: '#00000000'
+origin: center-center
+tab-groups: [bw, xx, sc, sw, jj, zz]
+groups:
+  background:
+    bg: {type: image, width: 100%, height: 100%, assets: 'file:smenu/-805186982.png'}
+  bw:
+    practice:
+      type: button
+      width: 14.8%
+      height: 8.8%
+      x: -0.45%
+      y: -30%
+      assets: 'file:smenu/-1618896725.png'
+      assets2: 'file:smenu/-1039631804.png'
+      shadow: true
+      hover-name: '&e练习场'
+      hover-target: desc.text
+      hover-text: ['&c&l%aerjoiner_o_practicing%个玩家游戏中....', '&e&l✦ &6&l游戏简介 ：', '&9练习场拥有墙搭、侧搭、落地水等', '&9多种练习模式，', '&9可以帮你磨炼技术，', '&9早日成为起床高手 !']
+      animation:
+        onOpen: [{type: slide, from-x: -17%, to-x: target, duration: 5, delay: 0, easing: ease-out}]
+      event:
+        onClick: ['-cmd default join practicing']
+    solo:
+      type: button
+      width: 14.8%
+      height: 8.8%
+      x: -0.45%
+      y: -20.3%
+      assets: 'file:smenu/1922292164.png'
+      assets2: 'file:smenu/-1039631804.png'
+      shadow: true
+      hover-name: '&e8队单人'
+      hover-target: desc.text
+      hover-text: ['&c&l%aerjoiner_o_bwsolo%个玩家游戏中....', '&e&l✦ &6&l游戏简介 ：', '&9经典的起床战争玩法！', '&9节奏较快，更看重个人实力。', '&9你将依靠自己的力量，', '&9摧毁其他7名玩家的床并击败他们，', '&9存活到最后取得胜利！']
+      animation:
+        onOpen: [{type: slide, from-x: -17%, to-x: target, duration: 5, delay: 1, easing: ease-out}]
+      event:
+        onClick: ['-cmd default join bwsolo']
+    duo:
+      type: button
+      width: 14.8%
+      height: 8.8%
+      x: -0.45%
+      y: -10.6%
+      assets: 'file:smenu/652743162.png'
+      assets2: 'file:smenu/-1039631804.png'
+      shadow: true
+      hover-name: '&e8队双人'
+      hover-target: desc.text
+      hover-text: ['&c&l%aerjoiner_o_bwdul%个玩家游戏中....', '&e&l✦ &6&l游戏简介 ：', '&9经典的起床战争玩法！', '&9节奏较快，更看重个人实力。', '&9你将依靠自己的力量，', '&9摧毁其他7个队伍的床并击败他们，', '&9存活到最后取得胜利！']
+      animation:
+        onOpen: [{type: slide, from-x: -17%, to-x: target, duration: 5, delay: 2, easing: ease-out}]
+      event:
+        onClick: ['-cmd default join bwdul']
+    squad:
+      type: button
+      width: 14.8%
+      height: 8.8%
+      x: -0.45%
+      y: -0.9%
+      assets: 'file:smenu/-315703485.png'
+      assets2: 'file:smenu/-1039631804.png'
+      shadow: true
+      hover-name: '&e4队4人'
+      hover-target: desc.text
+      hover-text: ['&c&l%aerjoiner_o_bw44%个玩家游戏中....', '&e&l✦ &6&l游戏简介 ：', '&9最热门的起床战争玩法！', '&9你将与其他3名玩家组成队伍，', '&9保护好己方队伍的床，', '&9收集资源，不断发育，', '&9伺机摧毁其他队伍的床', '&9并击败他们赢得胜利！']
+      animation:
+        onOpen: [{type: slide, from-x: -17%, to-x: target, duration: 5, delay: 3, easing: ease-out}]
+      event:
+        onClick: ['-cmd default join bw44']
+    rush16:
+      type: button
+      width: 14.8%
+      height: 8.8%
+      x: -0.45%
+      y: 8.8%
+      assets: 'file:smenu/-1414465043.png'
+      assets2: 'file:smenu/-1039631804.png'
+      shadow: true
+      hover-name: '&e无限火力16'
+      hover-target: desc.text
+      hover-text: ['&c&l%aerjoiner_o_bw16%个玩家游戏中....', '&e&l✦ &6&l游戏简介 ：', '&9经典的起床战争玩法！', '&9节奏较快，更看重个人实力。', '&9你将依靠自己的力量，', '&9摧毁其他7个队伍的床并击败他们，', '&9存活到最后取得胜利！']
+      animation:
+        onOpen: [{type: slide, from-x: -17%, to-x: target, duration: 5, delay: 4, easing: ease-out}]
+      event:
+        onClick: ['-cmd default join bw16t']
+    rush32:
+      type: button
+      width: 14.8%
+      height: 8.8%
+      x: -0.45%
+      y: 18.5%
+      assets: 'file:smenu/1811264852.png'
+      assets2: 'file:smenu/-1039631804.png'
+      shadow: true
+      hover-name: '&e无限火力32'
+      hover-target: desc.text
+      hover-text: ['&c&l%aerjoiner_o_bwxp32%个玩家游戏中....', '&e&l✦ &6&l游戏简介 ：', '&9更快节奏的起床战争玩法！', '&9你将与其他3名玩家组成队伍，', '&9摧毁其他7个队伍的床并击败他们，', '&9存活到最后取得胜利！']
+      animation:
+        onOpen: [{type: slide, from-x: -17%, to-x: target, duration: 5, delay: 5, easing: ease-out}]
+      event:
+        onClick: ['-cmd default join bwxp32']
+  xx:
+    party:
+      type: button
+      width: 14.8%
+      height: 8.8%
+      x: -0.45%
+      y: -30%
+      assets: 'file:smenu/435557163.png'
+      assets2: 'file:smenu/-1039631804.png'
+      shadow: true
+      hover-name: '&e小游戏派对'
+      hover-target: desc.text
+      hover-text: ['&6&l休闲游戏 · 小游戏派对', '&9轮流挑战不同的小游戏。', '&9看看谁能拿到最高分！']
+      animation:
+        onOpen: [{type: slide, from-x: -17%, to-x: target, duration: 5, delay: 0, easing: ease-out}]
+      event:
+        onClick: ['-msg &a你选择了休闲游戏 · 小游戏派对']
+    potato:
+      type: button
+      width: 14.8%
+      height: 8.8%
+      x: -0.45%
+      y: -20.3%
+      assets: 'file:smenu/-138133204.png'
+      assets2: 'file:smenu/-1039631804.png'
+      shadow: true
+      hover-name: '&e烫手山芋'
+      hover-target: desc.text
+      hover-text: ['&6&l休闲游戏 · 烫手山芋', '&9在时间结束之前，', '&9把烫手的山芋传给对手！']
+      animation:
+        onOpen: [{type: slide, from-x: -17%, to-x: target, duration: 5, delay: 1, easing: ease-out}]
+      event:
+        onClick: ['-msg &a你选择了休闲游戏 · 烫手山芋']
+    stack:
+      type: button
+      width: 14.8%
+      height: 8.8%
+      x: -0.45%
+      y: -10.6%
+      assets: 'file:smenu/1466350827.png'
+      assets2: 'file:smenu/-1039631804.png'
+      shadow: true
+      hover-name: '&e叠叠乐'
+      hover-target: desc.text
+      hover-text: ['&6&l休闲游戏 · 叠叠乐', '&9找准落点，稳住节奏。', '&9试试你能叠多高！']
+      animation:
+        onOpen: [{type: slide, from-x: -17%, to-x: target, duration: 5, delay: 2, easing: ease-out}]
+      event:
+        onClick: ['-msg &a你选择了休闲游戏 · 叠叠乐']
+    sheep:
+      type: button
+      width: 14.8%
+      height: 8.8%
+      x: -0.45%
+      y: -0.9%
+      assets: 'file:smenu/391666883.png'
+      assets2: 'file:smenu/-1039631804.png'
+      shadow: true
+      hover-name: '&e抢羊大作战'
+      hover-target: desc.text
+      hover-text: ['&6&l休闲游戏 · 抢羊大作战', '&9把羊带回自己的领地。', '&9记得保护好自家的羊！']
+      animation:
+        onOpen: [{type: slide, from-x: -17%, to-x: target, duration: 5, delay: 3, easing: ease-out}]
+      event:
+        onClick: ['-msg &a你选择了休闲游戏 · 抢羊大作战']
+  sc:
+    block:
+      type: button
+      width: 14.8%
+      height: 8.8%
+      x: -0.45%
+      y: -30%
+      assets: 'file:smenu/11497552.png'
+      assets2: 'file:smenu/-1039631804.png'
+      shadow: true
+      hover-name: '&e单方块'
+      hover-target: desc.text
+      hover-text: ['&6&l生存游戏 · 单方块', '&9从一块方块出发，', '&9一点一点扩建家园。']
+      animation:
+        onOpen: [{type: slide, from-x: -17%, to-x: target, duration: 5, delay: 0, easing: ease-out}]
+      event:
+        onClick: ['-msg &a你选择了生存游戏 · 单方块']
+    fairy:
+      type: button
+      width: 14.8%
+      height: 8.8%
+      x: -0.45%
+      y: -20.3%
+      assets: 'file:smenu/-395571277.png'
+      assets2: 'file:smenu/-1039631804.png'
+      shadow: true
+      hover-name: '&e仙境'
+      hover-target: desc.text
+      hover-text: ['&6&l生存游戏 · 仙境', '&9和伙伴一起探索仙境，', '&9寻找一处安家的好地方。']
+      animation:
+        onOpen: [{type: slide, from-x: -17%, to-x: target, duration: 5, delay: 1, easing: ease-out}]
+      event:
+        onClick: ['-msg &a你选择了生存游戏 · 仙境']
+    dragon:
+      type: button
+      width: 14.8%
+      height: 8.8%
+      x: -0.45%
+      y: -10.6%
+      assets: 'file:smenu/290474512.png'
+      assets2: 'file:smenu/-1039631804.png'
+      shadow: true
+      hover-name: '&e龙域生存'
+      hover-target: desc.text
+      hover-text: ['&6&l生存游戏 · 龙域生存', '&9在龙域收集资源，', '&9建造据点，迎接挑战。']
+      animation:
+        onOpen: [{type: slide, from-x: -17%, to-x: target, duration: 5, delay: 2, easing: ease-out}]
+      event:
+        onClick: ['-msg &a你选择了生存游戏 · 龙域生存']
+    diamond:
+      type: button
+      width: 14.8%
+      height: 8.8%
+      x: -0.45%
+      y: -0.9%
+      assets: 'file:smenu/-1563180705.png'
+      assets2: 'file:smenu/-1039631804.png'
+      shadow: true
+      hover-name: '&e钻石大陆'
+      hover-target: desc.text
+      hover-text: ['&6&l生存游戏 · 钻石大陆', '&9带上工具深入矿洞，', '&9寻找大陆深处的宝藏。']
+      animation:
+        onOpen: [{type: slide, from-x: -17%, to-x: target, duration: 5, delay: 3, easing: ease-out}]
+      event:
+        onClick: ['-msg &a你选择了生存游戏 · 钻石大陆']
+  sw:
+    sky_solo:
+      type: button
+      width: 14.8%
+      height: 8.8%
+      x: -0.45%
+      y: -30%
+      assets: 'file:smenu/1576310723.png'
+      assets2: 'file:smenu/-1039631804.png'
+      shadow: true
+      hover-name: '&e空岛单人'
+      hover-target: desc.text
+      hover-text: ['&c&l%aerjoiner_o_swsolo%个玩家游戏中....', '&e&l✦ &6&l游戏简介 ：', '&9运气与实力的对决！', '&9你将独自一人，', '&9搜集装备和资源,', '&9击败全部玩家取得胜利！']
+      animation:
+        onOpen: [{type: slide, from-x: -17%, to-x: target, duration: 5, delay: 0, easing: ease-out}]
+      event:
+        onClick: ['-cmd default join bwsolo']
+    sky_duo:
+      type: button
+      width: 14.8%
+      height: 8.8%
+      x: -0.45%
+      y: -20.3%
+      assets: 'file:smenu/419557673.png'
+      assets2: 'file:smenu/-1039631804.png'
+      shadow: true
+      hover-name: '&e空岛双人'
+      hover-target: desc.text
+      hover-text: ['&c&l%aerjoiner_o_swdul%个玩家游戏中....', '&e&l✦ &6&l游戏简介 ：', '&9运气与实力的对决！', '&9你将与另一名玩家组成队伍，', '&9搜集装备和资源,', '&9击败全部玩家取得胜利！']
+      animation:
+        onOpen: [{type: slide, from-x: -17%, to-x: target, duration: 5, delay: 1, easing: ease-out}]
+      event:
+        onClick: ['-cmd default join bwdul']
+  jj:
+    jj_waste:
+      type: button
+      width: 14.8%
+      height: 8.8%
+      x: -0.45%
+      y: -30%
+      assets: 'file:smenu/1790331128.png'
+      assets2: 'file:smenu/-1039631804.png'
+      shadow: true
+      hover-name: '&e废土（等级限制）'
+      hover-target: desc.text
+      hover-text: ['&c&l%aerjoiner_o_afternukes%个玩家游戏中....', '&e&l✦ &6&l游戏简介 ：', '&9前往废土收集资源', '&9回到庇护所强化自身','&9努力在末世中挣扎求生吧','&9此玩法仅限2级以上玩家进入']
+      animation:
+        onOpen: [{type: slide, from-x: -17%, to-x: target, duration: 5, delay: 0, easing: ease-out}]
+      event:
+        onClick: ['-cmd default join afternukes']
+    jj_wild:
+      type: button
+      width: 14.8%
+      height: 8.8%
+      x: -0.45%
+      y: -20.3%
+      assets: 'file:smenu/1474583599.png'
+      assets2: 'file:smenu/-1039631804.png'
+      shadow: true
+      hover-name: '&e吃鸡荒野'
+      hover-target: desc.text
+      hover-text: ['&c&l%aerjoiner_o_pubgh%个玩家游戏中....', '&e&l✦ &6&l游戏简介 ：', '&9飞机会随机选择航线航行', '&9你需要通过跳伞选择下降位置', '&9尽最快速度收集箱子内物品，', '&9拿到弩箭武器', '&9活用选择的技能为自己抢得先机', '&9在“边界”来临之前，进入中心']
+      animation:
+        onOpen: [{type: slide, from-x: -17%, to-x: target, duration: 5, delay: 1, easing: ease-out}]
+      event:
+        onClick: ['-cmd default join pubgh']
+    career:
+      type: button
+      width: 14.8%
+      height: 8.8%
+      x: -0.45%
+      y: -10.6%
+      assets: 'file:smenu/-1523931763.png'
+      assets2: 'file:smenu/-1039631804.png'
+      shadow: true
+      hover-name: '&e职业战争'
+      hover-target: desc.text
+      hover-text: ['&c&l%aerjoiner_o_kit%个玩家游戏中....', '&e&l✦ &6&l游戏简介 ：', '&9原版PVP，十余种职业，', '&9以及无数精彩的技能！', '&9用风骚的操作与走位，', '&9击败你的敌人，', '&9赢得无尽的荣誉吧！']
+      animation:
+        onOpen: [{type: slide, from-x: -17%, to-x: target, duration: 5, delay: 2, easing: ease-out}]
+      event:
+        onClick: ['-cmd default join kit']
+    jj_arena:
+      type: button
+      width: 14.8%
+      height: 8.8%
+      x: -0.45%
+      y: -0.9%
+      assets: 'file:smenu/-566843866.png'
+      assets2: 'file:smenu/-1039631804.png'
+      shadow: true
+      hover-name: '&e竞技场(等级限制)'
+      hover-target: desc.text
+      hover-text: ['&c&l%aerjoiner_o_arena%个玩家游戏中....', '&e&l✦ &6&l游戏简介 ：', '&9想知道谁的实力更强？', '&9那就来竞技场一决高下吧！', '&9因竞技性较强', '&9此玩法仅限2级以上玩家进入']
+      animation:
+        onOpen: [{type: slide, from-x: -17%, to-x: target, duration: 5, delay: 3, easing: ease-out}]
+      event:
+        onClick: ['-cmd default join arena']
+    pit:
+      type: button
+      width: 14.8%
+      height: 8.8%
+      x: -0.45%
+      y: 8.8%
+      assets: 'file:smenu/1784913540.png'
+      assets2: 'file:smenu/-1039631804.png'
+      shadow: true
+      hover-name: '&e天坑之战(等级限制)'
+      hover-target: desc.text
+      hover-text: ['&c&l%aerjoiner_o_pit%个玩家游戏中....', '&e&l✦ &6&l游戏简介 ：', '&9史上节奏最快的PVP乱斗小游戏', '&9从此PK不再复杂，', '&9选择天赋，购买武器', '&9一跃而下开始战斗吧', '&9此玩法仅限2级以上玩家进入']
+      animation:
+        onOpen: [{type: slide, from-x: -17%, to-x: target, duration: 5, delay: 4, easing: ease-out}]
+      event:
+        onClick: ['-cmd op deluxehub open thepit']
+  zz:
+    waste:
+      type: button
+      width: 14.8%
+      height: 8.8%
+      x: -0.45%
+      y: -30%
+      assets: 'file:smenu/1790331128.png'
+      assets2: 'file:smenu/-1039631804.png'
+      shadow: true
+      hover-name: '&e废土'
+      hover-target: desc.text
+      hover-text: ['&6&l战争游戏 · 废土', '&9在废土上寻找物资，', '&9与队友合作，活到最后。']
+      animation:
+        onOpen: [{type: slide, from-x: -17%, to-x: target, duration: 5, delay: 0, easing: ease-out}]
+      event:
+        onClick: ['-msg &a你选择了战争游戏 · 废土']
+    arena:
+      type: button
+      width: 14.8%
+      height: 8.8%
+      x: -0.45%
+      y: -20.3%
+      assets: 'file:smenu/-566843866.png'
+      assets2: 'file:smenu/-1039631804.png'
+      shadow: true
+      hover-name: '&e竞技场'
+      hover-target: desc.text
+      hover-text: ['&6&l战争游戏 · 竞技场', '&9选好装备，进入竞技场。', '&9用走位和时机战胜对手。']
+      animation:
+        onOpen: [{type: slide, from-x: -17%, to-x: target, duration: 5, delay: 1, easing: ease-out}]
+      event:
+        onClick: ['-msg &a你选择了战争游戏 · 竞技场']
+    wild:
+      type: button
+      width: 14.8%
+      height: 8.8%
+      x: -0.45%
+      y: -10.6%
+      assets: 'file:smenu/1474583599.png'
+      assets2: 'file:smenu/-1039631804.png'
+      shadow: true
+      hover-name: '&e吃鸡荒野'
+      hover-target: desc.text
+      hover-text: ['&c&l%aerjoiner_o_pubgh%个玩家游戏中....', '&e&l✦ &6&l游戏简介 ：', '&9飞机会随机选择航线航行', '&9你需要通过跳伞选择下降位置', '&9尽最快速度收集箱子内物品，', '&9拿到弩箭武器', '&9活用选择的技能为自己抢得先机', '&9在“边界”来临之前，进入中心']
+      animation:
+        onOpen: [{type: slide, from-x: -17%, to-x: target, duration: 5, delay: 2, easing: ease-out}]
+      event:
+        onClick: ['-msg &a你选择了战争游戏 · 吃鸡荒野']
+  default:
+    gamebg:
+      type: image
+      width: 65%
+      height: 106%
+      x: -40%
+      y: 1.5%
+      assets: 'file:smenu/-1203436044.png'
+    bw:
+      type: button
+      width: default.bw.height * 280 / 236
+      height: 10% + 5.5vw
+      x: -36.5%
+      y: -23%
+      assets: 'file:smenu/1201067924.png'
+      assets2: 'file:smenu/1041077798.gif'
+      hover-scale: 1.1
+      hover-target: desc.text
+      hover-text: ['&e&l✧ &6&l起床战争', '&9保护可以使你重生的床，', '&9收集资源，', '&9依靠策略与智慧打败对手']
+      event:
+        onClick: ['-tab bw']
+        onRightClick: ['-tab']
+    xx:
+      type: button
+      width: default.xx.height * 280 / 236
+      height: 10% + 5.5vw
+      x: -36.5%
+      y: 0%
+      assets: 'file:smenu/-1665457470.png'
+      assets2: 'file:smenu/-1194179685.gif'
+      hover-scale: 1.1
+      hover-target: desc.text
+      hover-text: ['&6&l休闲游戏', '&9和朋友来一场轻松的小比赛。', '&9从旁边选择喜欢的玩法吧！']
+      event:
+        onClick: ['-tab xx']
+        onRightClick: ['-tab']
+    sc:
+      type: button
+      width: default.sc.height * 280 / 236
+      height: 10% + 5.5vw
+      x: -36.5%
+      y: 23%
+      assets: 'file:smenu/294230429.png'
+      assets2: 'file:smenu/-922936866.gif'
+      hover-scale: 1.1
+      hover-target: desc.text
+      hover-text: ['&6&l生存游戏', '&9采集、建造、探索。', '&9选一个世界，开始你的旅程。']
+      event:
+        onClick: ['-tab sc']
+        onRightClick: ['-tab']
+    sw:
+      type: button
+      width: default.sw.height * 280 / 236
+      height: 10% + 5.5vw
+      x: -20%
+      y: -23%
+      assets: 'file:smenu/-40936059.png'
+      assets2: 'file:smenu/549978533.gif'
+      hover-scale: 1.1
+      hover-target: desc.text
+      hover-text: ['&e&l✧ &6&l空岛战争', '&9运气与实力的对决！', '&9收集装备与资源，', '&9将其他玩家全部打败！']
+      event:
+        onClick: ['-tab sw']
+        onRightClick: ['-tab']
+    jj:
+      type: button
+      width: default.jj.height * 280 / 236
+      height: 10% + 5.5vw
+      x: -20%
+      y: 0%
+      assets: 'file:smenu/-875857390.png'
+      assets2: 'file:smenu/-422696707.gif'
+      hover-scale: 1.1
+      hover-target: desc.text
+      hover-text: ['&e&l✧ &6&l竞技游戏', '&9展现你真正的实力的时候到了', '&9击败所有的玩家获得胜利吧']
+      event:
+        onClick: ['-tab jj']
+        onRightClick: ['-tab']
+    zz:
+      type: button
+      width: default.zz.height * 280 / 236
+      height: 10% + 5.5vw
+      x: -20%
+      y: 23%
+      assets: 'file:smenu/-2083156007.png'
+      assets2: 'file:smenu/962826669.gif'
+      hover-scale: 1.1
+      hover-target: desc.text
+      hover-text: ['&6&l战争', '&9与你的队友一起合作', '&9战胜各种挑战来获得胜利吧']
+      event:
+        onClick: ['-tab zz']
+        onRightClick: ['-tab']
+  notice:
+    bg: {type: image, width: 40%, height: 39%, x: 27%, y: -27%, assets: 'file:smenu/-1530877480.png'}
+    img: {type: image, width: notice.img.height*470/277, height: 34%, x: 30%, y: -27.5%, assets: 'file:smenu/1777061273.png'}
+  desc:
+    bg: {type: image, width: 43%, height: 55%, x: 27%, y: 22%, assets: 'file:smenu/-2041946046.png'}
+    text:
+      type: text
+      shadow: false
+      text: ['&9&l亲爱的：%player%', '&9&l欢迎来到烟雨庭！', '&9请在左侧选择你想游玩的游戏！']
+      width: 28.5%
+      height: 26%
+      x: 28.5%
+      y: 26%
+      scale: 1.3
+      text-align: left
+      vertical-align: top
+      wrap: true
